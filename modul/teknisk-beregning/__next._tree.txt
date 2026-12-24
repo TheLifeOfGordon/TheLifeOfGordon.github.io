@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/2uv4sor3i7wso.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"modul","t":"d","k":"teknisk-beregning","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"modul","h":262208,"c":"$Q2"}]]
+0:{"b":"QJJ8bvbwFwZzfh0qxop2B","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
