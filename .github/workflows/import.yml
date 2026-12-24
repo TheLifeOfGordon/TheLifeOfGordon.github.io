@@ -1,9 +1,11 @@
 name: import-pages
 
+# Opdatering: læg en tar.gz med indholdet af out/ et sted, der kan hentes,
+# skriv URL'en i .import/url.txt og ændr .import/trigger.txt i samme commit.
 on:
   push:
     paths:
-      - '.import/url.txt'
+      - '.import/trigger.txt'
   workflow_dispatch:
 
 jobs:
@@ -22,6 +24,7 @@ jobs:
           mkdir -p /tmp/site
           tar -xzf /tmp/site.tar.gz -C /tmp/site
           test -f /tmp/site/index.html
+          test -f /tmp/site/.nojekyll
       - name: Push site to gh-pages
         run: |
           git config user.name "Jacob Gordon"
