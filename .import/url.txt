@@ -1,1 +1,1 @@
-Indsæt en direkte download-URL til en tar.gz med indholdet af out/ her.
+https://tmpfiles.org/dl/1798189606.0fb71be70395b309/wiAoPCsE8oKx/el-akademi-r38.tar.gz
