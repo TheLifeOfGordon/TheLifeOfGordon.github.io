@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/3luy9fxusb1ru.css","style"]
+:HL["/_next/static/chunks/3ek5ud1ql-rxz.css","style"]
+:HL["/_next/static/chunks/3nwyjk4sc3icm.css","style"]
+:HC["/",""]
+:HL["/_next/static/chunks/1cifl6_wci9v6.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"opslag","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"udforsk","h":96,"c":"$Q2"}]]
+0:{"b":"pVkT5SjcaGn7l2SOfO3Fk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

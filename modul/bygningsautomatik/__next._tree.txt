@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/3luy9fxusb1ru.css","style"]
+:HL["/_next/static/chunks/3ek5ud1ql-rxz.css","style"]
+:HL["/_next/static/chunks/3nwyjk4sc3icm.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"modul","t":"d","k":"bygningsautomatik","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"modul","h":262240,"c":"$Q2"}]]
+0:{"b":"pVkT5SjcaGn7l2SOfO3Fk","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

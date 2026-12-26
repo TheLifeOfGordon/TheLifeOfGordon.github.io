@@ -1,0 +1,53 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/33bim4jlm9zch.js"
+3:"/_next/static/chunks/3h-3-swvca8pj.js"
+4:"ProgressProvider"
+5:I[13381,["$2","$3"],"$4"]
+6:I[87771,["$2","$3"],"default"]
+7:I[39756,["$2","$3"],"default"]
+8:I[37457,["$2","$3"],"default"]
+9:I[22016,["$2","$3"],""]
+:HL["/_next/static/chunks/3luy9fxusb1ru.css","style"]
+:HL["/_next/static/chunks/3ek5ud1ql-rxz.css","style"]
+:HL["/_next/static/chunks/3nwyjk4sc3icm.css","style"]
+15:X
+19:X
+19:C
+1a:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L1b","p":"$@1c","v":null,"s":"$15"}}]]
+16:[["children",{"s":"beregn","h":96,"d":{"r":"$L17","p":"$@18","v":"$19","s":"$15"},"c":"$Q1a"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3luy9fxusb1ru.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3ek5ud1ql-rxz.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/3nwyjk4sc3icm.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/33bim4jlm9zch.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3h-3-swvca8pj.js","async":true}]],["$","html",null,{"lang":"da","children":["$","body",null,{"children":["$","$L5",null,{"lessonIds":["byggesten/elektronen-og-ladningen","byggesten/spaending-og-potentiale","byggesten/stroem-og-ampere","byggesten/modstand","byggesten/effekt-og-energi","byggesten/ohms-lov","byggesten/magnetfeltet-omkring-en-leder","byggesten/hoejrehaandsreglen","byggesten/kraft-mellem-to-ledere","bygningsinstallation/lovgivningshierarkiet-og-ansvar","bygningsinstallation/dimensionering-og-overbelastningsbeskyttelse","bygningsinstallation/kortslutningsberegning-og-kortslutningsbeskyttelse","bygningsinstallation/spaendingsfald","bygningsinstallation/jordingssystemer-og-fejlbeskyttelse","bygningsinstallation/selektivitet-mcb-og-spd","bygningsautomatik/automatik-og-styringsprincipper","bygningsautomatik/sensorer-og-aktuatorer","bygningsautomatik/systemer-og-netvaerket","bygningsautomatik/belysning-fra-sensor-til-funktion","bygningsautomatik/ets6-programmering-og-dali","bygningsautomatik/tradloest-dokumentation-og-aflevering","teknisk-beregning/trigonometri-enhedscirkel-og-vekselspaending","teknisk-beregning/reaktans-og-impedans-i-seriekreds","teknisk-beregning/effekt-effektfaktor-og-kontrol","teknisk-beregning/parallelforbindelse-og-resonans","teknisk-beregning/trefaset-belastning-i-praksis","teknisk-beregning/effektfaktor-og-kompensering","virksomhedsteori/virksomhedsgrundlag-marked-og-strategi","virksomhedsteori/tilbud-timer-materialer-og-daekningsbidrag","virksomhedsteori/projektplanlaegning-og-bemanding","virksomhedsteori/aftaler-og-ab18","virksomhedsteori/medarbejdere-team-og-moeder","virksomhedsteori/projektokonomi-og-aflevering","informationsteknologi/projektmappe-mail-og-kildekritik","informationsteknologi/word-projektrapport-og-typografi","informationsteknologi/excel-data-formler-og-kontrol","informationsteknologi/microsoft-project-plan-og-deadlines","informationsteknologi/eltegning-c213-og-tegningsskilt","informationsteknologi/revit-model-samarbejde-og-aflevering"],"children":[["$","a",null,{"className":"skip-link","href":"#hovedindhold","children":"Spring til indholdet på El Akademi"}],["$","div",null,{"className":"app-shell yd-shell","children":[["$","$L6",null,{}],["$","div",null,{"className":"app-main yd-main","children":[["$","main",null,{"id":"hovedindhold","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","div",null,{"className":"page not-found","children":[["$","h1",null,{"children":"Siden findes ikke"}],["$","p",null,{"children":"Den side, du leder efter, er der ikke – måske er adressen skrevet forkert."}],["$","$L9",null,{"href":"/","className":"text-button","children":"Gå til forsiden"}]]}],[]]}]}],["$","footer",null,{"className":"site-footer yd-footer","children":[["$","span",null,{"className":"yd-footer-brand","children":[["$","svg",null,{"className":"yd-logo-mark","viewBox":"0 0 64 64","width":22,"height":22,"aria-hidden":"true","focusable":"false","children":[["$","g",null,{"fill":"none","stroke":"currentColor","strokeWidth":"3.6","strokeLinecap":"round","strokeLinejoin":"round","children":[["$","path",null,{"d":"M46 11 H19 V53 H46"}],["$","path",null,{"d":"M19 32 H41"}]]}],["$","circle",null,{"cx":"46","cy":"32","r":"5","fill":"currentColor"}]]}],"elakademi. ",["$","em",null,{"children":"Forstå det usynlige."}]]}],["$","nav",null,{"className":"yd-footer-links","aria-label":"Sider i sidefoden","children":["$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11"]}],"$L12"]}]]}]]}],"$L13"]}]}]}]]}],"p":"$@14","v":null,"s":"$15"},"c":"$Q16"},"h":{"r":"$L1d","p":"$@1e","v":null,"s":"$15"}},"u":"$@1f","b":"pVkT5SjcaGn7l2SOfO3Fk"}
+20:I[32119,["$2","$3"],"default"]
+21:"/_next/static/chunks/3us6f5_ryypm1.js"
+22:"/_next/static/chunks/2xm_gupzu4yrk.js"
+23:"/_next/static/chunks/0vp_p-xaitd9x.js"
+24:"/_next/static/chunks/2v3dkghejtgxp.js"
+25:I[76429,["$2","$3","$21","$22","$23","$24"],"default"]
+26:I[97367,["$2","$3"],"OutletBoundary"]
+27:"$Sreact.suspense"
+29:"ViewportBoundary"
+2a:I[97367,["$2","$3"],"$29"]
+2b:"MetadataBoundary"
+2c:I[97367,["$2","$3"],"$2b"]
+2d:I[27201,["$2","$3"],"IconMark"]
+:HL["/_next/static/chunks/38jjjd-esy-o_.css","style"]
+a:["$","a","/",{"href":"/","children":"Hjem"}]
+b:["$","a","/udforsk/",{"href":"/udforsk/","children":"Udforsk"}]
+c:["$","a","/videnskort/",{"href":"/videnskort/","children":"Videnskort"}]
+d:["$","a","/beregn/",{"href":"/beregn/","children":"Beregn"}]
+e:["$","a","/byg/",{"href":"/byg/","children":"Byg & simulér"}]
+f:["$","a","/mit/",{"href":"/mit/","children":"Mit arbejdsrum"}]
+10:["$","a","/forloeb/",{"href":"/forloeb/","children":"Forløb"}]
+11:["$","a","/kvalitet/",{"href":"/kvalitet/","children":"Kvalitet og metode"}]
+12:["$","p",null,{"className":"yd-footer-note","children":"Beregninger, noter og projekter ligger kun i denne browser på denne enhed."}]
+13:["$","$L20",null,{}]
+17:["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}]
+1b:["$","$1","c",{"children":[["$","$L25",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/38jjjd-esy-o_.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3us6f5_ryypm1.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2xm_gupzu4yrk.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0vp_p-xaitd9x.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/2v3dkghejtgxp.js","async":true}]],["$","$L26",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]]}]
+1d:["$","$1","h",{"children":[null,["$","$L2a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Beregn · El Akademi"}],["$","meta","1",{"name":"description","content":"El Akademi Beregn: start med hvad du kender, og følg kæden fra oplysninger og metode til bogstavform, talform, resultat, kontrol og faglig forklaring. 31 beregnere med formler, kontroller og kilder."}],["$","meta","2",{"name":"application-name","content":"El Akademi"}],["$","meta","3",{"property":"og:title","content":"El Akademi · Forstå det usynlige"}],["$","meta","4",{"property":"og:description","content":"El Akademi samler teori, moduler, lektioner og levende laboratorier i ét interaktivt elektroteknisk univers: forstå fysikken, udforsk sammenhængene og beregn virkeligheden."}],["$","meta","5",{"property":"og:site_name","content":"El Akademi"}],["$","meta","6",{"property":"og:locale","content":"da_DK"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"El Akademi · Forstå det usynlige"}],["$","meta","10",{"name":"twitter:description","content":"El Akademi samler teori, moduler, lektioner og levende laboratorier i ét interaktivt elektroteknisk univers: forstå fysikken, udforsk sammenhængene og beregn virkeligheden."}],["$","link","11",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","$L2d","12",{}]]}]}],null]}],null]}]
+28:null
+1f:true
+15:300
+15:C
+18:"$undefined"
+1e:"$undefined"
+1c:"$undefined"
+14:"$undefined"

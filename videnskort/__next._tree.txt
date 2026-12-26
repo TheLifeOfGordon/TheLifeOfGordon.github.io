@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/3luy9fxusb1ru.css","style"]
+:HL["/_next/static/chunks/3ek5ud1ql-rxz.css","style"]
+:HL["/_next/static/chunks/3nwyjk4sc3icm.css","style"]
+:HC["/",""]
+:HL["/_next/static/chunks/1zrhv53gxk6w_.css","style"]
+:HL["/_next/static/chunks/3xl227mzea3e1.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"videnskort","h":96,"c":"$Q2"}]]
+0:{"b":"pVkT5SjcaGn7l2SOfO3Fk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

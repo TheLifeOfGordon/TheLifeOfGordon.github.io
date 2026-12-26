@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/33bim4jlm9zch.js"
+3:"/_next/static/chunks/3h-3-swvca8pj.js"
+4:"ProgressProvider"
+5:I[13381,["$2","$3"],"$4"]
+6:I[87771,["$2","$3"],"default"]
+7:I[39756,["$2","$3"],"default"]
+8:I[37457,["$2","$3"],"default"]
+9:"/_next/static/chunks/40-3t7q5smi5_.js"
+a:"/_next/static/chunks/0vp_p-xaitd9x.js"
+b:"/_next/static/chunks/0vq52o95cica-.js"
+c:I[22016,["$2","$3","$9","$a","$b"],""]
+:HL["/_next/static/chunks/3luy9fxusb1ru.css","style"]
+:HL["/_next/static/chunks/3ek5ud1ql-rxz.css","style"]
+:HL["/_next/static/chunks/3nwyjk4sc3icm.css","style"]
+18:X
+0:{"t":{"t":{"s":"","h":262160,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3luy9fxusb1ru.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3ek5ud1ql-rxz.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/3nwyjk4sc3icm.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/33bim4jlm9zch.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3h-3-swvca8pj.js","async":true}]],["$","html",null,{"lang":"da","children":["$","body",null,{"children":["$","$L5",null,{"lessonIds":["byggesten/elektronen-og-ladningen","byggesten/spaending-og-potentiale","byggesten/stroem-og-ampere","byggesten/modstand","byggesten/effekt-og-energi","byggesten/ohms-lov","byggesten/magnetfeltet-omkring-en-leder","byggesten/hoejrehaandsreglen","byggesten/kraft-mellem-to-ledere","bygningsinstallation/lovgivningshierarkiet-og-ansvar","bygningsinstallation/dimensionering-og-overbelastningsbeskyttelse","bygningsinstallation/kortslutningsberegning-og-kortslutningsbeskyttelse","bygningsinstallation/spaendingsfald","bygningsinstallation/jordingssystemer-og-fejlbeskyttelse","bygningsinstallation/selektivitet-mcb-og-spd","bygningsautomatik/automatik-og-styringsprincipper","bygningsautomatik/sensorer-og-aktuatorer","bygningsautomatik/systemer-og-netvaerket","bygningsautomatik/belysning-fra-sensor-til-funktion","bygningsautomatik/ets6-programmering-og-dali","bygningsautomatik/tradloest-dokumentation-og-aflevering","teknisk-beregning/trigonometri-enhedscirkel-og-vekselspaending","teknisk-beregning/reaktans-og-impedans-i-seriekreds","teknisk-beregning/effekt-effektfaktor-og-kontrol","teknisk-beregning/parallelforbindelse-og-resonans","teknisk-beregning/trefaset-belastning-i-praksis","teknisk-beregning/effektfaktor-og-kompensering","virksomhedsteori/virksomhedsgrundlag-marked-og-strategi","virksomhedsteori/tilbud-timer-materialer-og-daekningsbidrag","virksomhedsteori/projektplanlaegning-og-bemanding","virksomhedsteori/aftaler-og-ab18","virksomhedsteori/medarbejdere-team-og-moeder","virksomhedsteori/projektokonomi-og-aflevering","informationsteknologi/projektmappe-mail-og-kildekritik","informationsteknologi/word-projektrapport-og-typografi","informationsteknologi/excel-data-formler-og-kontrol","informationsteknologi/microsoft-project-plan-og-deadlines","informationsteknologi/eltegning-c213-og-tegningsskilt","informationsteknologi/revit-model-samarbejde-og-aflevering"],"children":[["$","a",null,{"className":"skip-link","href":"#hovedindhold","children":"Spring til indholdet på El Akademi"}],["$","div",null,{"className":"app-shell yd-shell","children":[["$","$L6",null,{}],["$","div",null,{"className":"app-main yd-main","children":[["$","main",null,{"id":"hovedindhold","children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","div",null,{"className":"page not-found","children":[["$","h1",null,{"children":"Siden findes ikke"}],["$","p",null,{"children":"Den side, du leder efter, er der ikke – måske er adressen skrevet forkert."}],["$","$Lc",null,{"href":"/","className":"text-button","children":"Gå til forsiden"}]]}],[]]}]}],["$","footer",null,{"className":"site-footer yd-footer","children":[["$","span",null,{"className":"yd-footer-brand","children":[["$","svg",null,{"className":"yd-logo-mark","viewBox":"0 0 64 64","width":22,"height":22,"aria-hidden":"true","focusable":"false","children":[["$","g",null,{"fill":"none","stroke":"currentColor","strokeWidth":"3.6","strokeLinecap":"round","strokeLinejoin":"round","children":[["$","path",null,{"d":"M46 11 H19 V53 H46"}],["$","path",null,{"d":"M19 32 H41"}]]}],["$","circle",null,{"cx":"46","cy":"32","r":"5","fill":"currentColor"}]]}],"elakademi. ",["$","em",null,{"children":"Forstå det usynlige."}]]}],["$","nav",null,{"className":"yd-footer-links","aria-label":"Sider i sidefoden","children":["$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14"]}],"$L15"]}]]}]]}],"$L16"]}]}]}]]}],"p":"$@17","v":null,"s":"$18"}}},"u":"$@19","b":"pVkT5SjcaGn7l2SOfO3Fk"}
+1a:I[32119,["$2","$3"],"default"]
+d:["$","a","/",{"href":"/","children":"Hjem"}]
+e:["$","a","/udforsk/",{"href":"/udforsk/","children":"Udforsk"}]
+f:["$","a","/videnskort/",{"href":"/videnskort/","children":"Videnskort"}]
+10:["$","a","/beregn/",{"href":"/beregn/","children":"Beregn"}]
+11:["$","a","/byg/",{"href":"/byg/","children":"Byg & simulér"}]
+12:["$","a","/mit/",{"href":"/mit/","children":"Mit arbejdsrum"}]
+13:["$","a","/forloeb/",{"href":"/forloeb/","children":"Forløb"}]
+14:["$","a","/kvalitet/",{"href":"/kvalitet/","children":"Kvalitet og metode"}]
+15:["$","p",null,{"className":"yd-footer-note","children":"Beregninger, noter og projekter ligger kun i denne browser på denne enhed."}]
+16:["$","$L1a",null,{}]
+18:300
+19:true
+18:C
+17:"$undefined"
