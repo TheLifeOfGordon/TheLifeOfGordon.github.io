@@ -1,0 +1,23 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/34l40bp_rq2rc.js"
+4:"/_next/static/chunks/0ak4kcrx5ni9z.js"
+5:"/_next/static/chunks/0wk9sis4yre4j.js"
+6:I[99590,["$3","$4","$5"],"default"]
+7:I[22016,["$3","$4","$5"],""]
+8:I[97367,["$3","$4"],"OutletBoundary"]
+9:"$Sreact.suspense"
+d:"ViewportBoundary"
+e:I[97367,["$3","$4"],"$d"]
+f:"MetadataBoundary"
+10:I[97367,["$3","$4"],"$f"]
+11:I[27201,["$3","$4"],"IconMark"]
+:HL["/_next/static/chunks/3phiojk1txbow.css","style"]
+c:X
+1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"forslag-page ea-home-quiet","children":[["$","section",null,{"className":"forslag-first","aria-labelledby":"home-title","children":[["$","h1",null,{"id":"home-title","className":"forslag-title","children":"Hvad sker der med strømmen?"}],["$","p",null,{"className":"forslag-led","children":"Træk i spændingen eller modstanden, og se elektronerne følge med."}],["$","$L6",null,{}]]}],["$","section",null,{"className":"forslag-next","aria-label":"Vej videre","children":["$","div",null,{"className":"forslag-choices","children":["$","$L7",null,{"href":"/udforsk/","className":"forslag-choice","children":["Udforsk elektricitet",["$","span",null,{"aria-hidden":"true","children":"→"}]]}]}]}],["$","section",null,{"className":"home-model home-circuit-panel","aria-labelledby":"home-model-title","children":[["$","h2",null,{"id":"home-model-title","children":"Om kredsløbet"}],["$","p",null,{"children":["Modellen er en ideel ohmsk modstand med konstant temperatur: ",["$","strong",null,{"children":"I = U / R"}]," og"," ",["$","strong",null,{"children":"P = U · I = I² · R = U² / R"}],". Elektronernes fart og bevægelse er relative visninger, ikke målte størrelser."]}],["$","span",null,{"className":"yd-spor yd-spor-antagelse","data-sporbarhed":"antagelse","data-sporbarhed-note":"Ohms lov og P = U·I er fra formelregisteret. Modellen regner med ideel ohmsk modstand ved konstant temperatur, og elektronernes fart er en relativ visning.","children":[["$","span",null,{"className":"yd-spor-label","children":"Antagelse"}],["$","span",null,{"className":"yd-spor-note","children":"Ohms lov og P = U·I er fra formelregisteret. Modellen regner med ideel ohmsk modstand ved konstant temperatur, og elektronernes fart er en relativ visning."}]]}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3phiojk1txbow.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0wk9sis4yre4j.js","async":true}]],["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]]}],"p":"$@b","v":null,"s":"$c"}}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$Le",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L10",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$9",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"El Akademi · Forstå det usynlige"}],["$","meta","1",{"name":"description","content":"El Akademi samler teori, moduler, lektioner og levende laboratorier i ét interaktivt elektroteknisk univers: forstå fysikken, udforsk sammenhængene og beregn virkeligheden."}],["$","meta","2",{"name":"application-name","content":"El Akademi"}],["$","meta","3",{"property":"og:title","content":"El Akademi · Forstå det usynlige"}],["$","meta","4",{"property":"og:description","content":"El Akademi samler teori, moduler, lektioner og levende laboratorier i ét interaktivt elektroteknisk univers: forstå fysikken, udforsk sammenhængene og beregn virkeligheden."}],["$","meta","5",{"property":"og:site_name","content":"El Akademi"}],["$","meta","6",{"property":"og:locale","content":"da_DK"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"El Akademi · Forstå det usynlige"}],["$","meta","10",{"name":"twitter:description","content":"El Akademi samler teori, moduler, lektioner og levende laboratorier i ét interaktivt elektroteknisk univers: forstå fysikken, udforsk sammenhængene og beregn virkeligheden."}],["$","link","11",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","$L11","12",{}]]}]}],null]}],null]}],"p":"$@12","v":null,"s":"$c"}},"u":"$@13","b":"J5MYta-pA8fUUaJZGS9VU"}
+a:null
+13:true
+c:300
+c:C
+12:"$undefined"
+b:"$undefined"

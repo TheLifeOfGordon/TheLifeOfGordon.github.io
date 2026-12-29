@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fbyg\u002Flab\u002F[lab]","\u002Fmodul\u002F[modul]","\u002Fmodul\u002F[modul]\u002F[lektion]","\u002Fudforsk\u002F[emne]","\u002Fudforsk\u002Funivers\u002F[univers]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
